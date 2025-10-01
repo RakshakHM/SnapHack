@@ -1,0 +1,22 @@
+﻿# Node
+node_modules/
+dist/
+build/
+
+# Env
+.env
+**/.env
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Prisma SQLite
+**/prisma/dev.db
+**/prisma/dev.db-journal
+
+# Vite
+*.local
+
